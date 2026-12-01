@@ -24,6 +24,8 @@ public final class Capture {
   private Integer pageHttpStatus;
   private Instant capturedAt;
   private String finalUrl;
+  private String pageTitle;
+  private String pageDescription;
   private String mediaSha256;
   private String downloadUrl;
   private Instant expiresAt;
@@ -167,6 +169,25 @@ public final class Capture {
    */
   public String finalUrl() {
     return finalUrl;
+  }
+
+  /**
+   * Returns the page's title, as the browser had it once the page had loaded.
+   *
+   * @return the title, or {@code null} if the page has none
+   */
+  public String pageTitle() {
+    return pageTitle;
+  }
+
+  /**
+   * Returns the page's description: its description meta tag, or its {@code og:description} when it
+   * has no other.
+   *
+   * @return the description, or {@code null} if the page has neither
+   */
+  public String pageDescription() {
+    return pageDescription;
   }
 
   /**

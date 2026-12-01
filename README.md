@@ -12,14 +12,14 @@ Maven:
 <dependency>
   <groupId>com.websitescreenshotworld</groupId>
   <artifactId>websitescreenshotworld-java</artifactId>
-  <version>0.4.0</version>
+  <version>0.5.0</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("com.websitescreenshotworld:websitescreenshotworld-java:0.4.0")
+implementation("com.websitescreenshotworld:websitescreenshotworld-java:0.5.0")
 ```
 
 The library needs Java 11 or later and depends only on `jackson-databind`.
